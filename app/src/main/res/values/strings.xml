@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Number Guessing Game</string>
+    <string name="game_title">Guess Master</string>
+    <string name="set_range">Select Range</string>
+    <string name="min">Min</string>
+    <string name="max">Max</string>
+    <string name="start_game">Start Playing</string>
+    <string name="guess_instruction">I am thinking of a number between %1$d and %2$d</string>
+    <string name="your_guess">Your Guess</string>
+    <string name="check_guess">Submit Guess</string>
+    <string name="reset_game">Try Again</string>
+    <string name="too_low">Higher! 📈</string>
+    <string name="too_high">Lower! 📉</string>
+    <string name="correct">Bingo! 🎉\nYou nailed it in %1$d tries!</string>
+    <string name="error_range">Max must be greater than Min</string>
+    <string name="error_empty">Enter both min and max</string>
+    <string name="error_guess">What\'s your guess?</string>
+    <string name="game_icon_desc">Game Icon</string>
+    <string name="tries_count">Attempts: %1$d</string>
+</resources>
